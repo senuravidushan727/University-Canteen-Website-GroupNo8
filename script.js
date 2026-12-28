@@ -1,5 +1,5 @@
 const filterButtons = document.querySelectorAll('.category');
-const foodCards = document.querySelectorAll('.food-card');
+const foodCards = document.querySelectorAll('.food-card2');
 
 filterButtons.forEach(button => {
     button.addEventListener('click', () => {
